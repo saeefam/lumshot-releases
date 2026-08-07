@@ -1,83 +1,118 @@
 # Lumshot
 
-<p align="center">
-  <img src="https://lumshot.app/logo.png" alt="Lumshot Logo" width="120">
-</p>
 
 <h3 align="center">
 Capture, annotate, record, and share screenshots faster.
 </h3>
 
 <p align="center">
-A modern screenshot and screen recording tool for macOS and Windows.
+A modern screenshot and screen recording app for macOS and Windows.
 </p>
 
 <p align="center">
-<a href="https://lumshot.app">🌐 Website</a> •
+<a href="https://lumshot.app">Website</a> •
 <a href="https://lumshot.app/download">Download</a> •
 <a href="https://lumshot.app/support">Support</a>
 </p>
 
+---
 
 ## ✨ About Lumshot
 
-Lumshot is a modern screenshot and screen recording app built for developers, designers, QA teams, and anyone who needs to communicate visually.
+Lumshot is a modern screenshot and screen recording tool designed to make visual communication faster and easier.
 
-Capture your screen, annotate important details, extract text with OCR, redact sensitive information, record walkthroughs, and share polished visuals in seconds.
+Capture your screen, add annotations, highlight important details, extract text with OCR, hide sensitive information, and create clear visual explanations in seconds.
 
-Lumshot turns screenshots into clear, actionable communication.
+Whether you are a developer, designer, QA engineer, educator, or content creator, Lumshot helps you communicate ideas through visuals.
 
+---
 
 ## 🚀 Features
 
 ### 📸 Screenshot Capture
+
+Capture anything on your screen quickly:
+
 - Full screen capture
 - Area selection
 - Window capture
-- Scrolling capture
+- Scrolling screenshots
 - Instant screenshot editing
 
-### ✏️ Powerful Annotation
+---
+
+### ✏️ Powerful Annotation Tools
+
+Make screenshots easier to understand:
+
 - Arrows
 - Shapes
 - Text
 - Highlights
-- Blur tools
-- Step indicators
+- Blur tool
+- Step numbers
 - Callouts
 
-### 🤖 AI-Powered Workflow
-- Capture and instantly paste screenshots into AI assistants
-- Designed for ChatGPT, Claude, Gemini, and other AI tools
-- Explain issues faster with visual context
+---
 
 ### 🔍 OCR Text Extraction
-Extract text from screenshots and reuse information instantly.
+
+Extract text directly from screenshots and reuse information without manually typing.
+
+---
 
 ### 🔒 Smart Redaction
-Protect private information by hiding sensitive content before sharing.
+
+Protect sensitive information before sharing screenshots.
+
+Quickly hide:
+
+- Personal information
+- Private messages
+- Confidential data
+- Sensitive details
+
+---
 
 ### 🎥 Screen Recording
-Create quick recordings for tutorials, bug reports, and product feedback.
 
+Create quick screen recordings for:
+
+- Bug reports
+- Tutorials
+- Product demonstrations
+- Design feedback
+
+---
 
 ## 💡 Built For
 
-### Developers
+### 👨‍💻 Developers
+
 - Explain bugs clearly
 - Share error messages
 - Create better issue reports
+- Communicate technical problems visually
 
-### Designers
-- Give visual feedback
+### 🎨 Designers
+
+- Share design feedback
 - Review interfaces
-- Share design improvements
+- Explain visual changes
 
-### Teams
-- Communicate faster
-- Create documentation
-- Replace long explanations with visuals
+### 🧪 QA Teams
 
+- Document issues faster
+- Create clear bug reports
+- Share reproducible problems
+
+### 📚 Educators & Creators
+
+- Create tutorials
+- Explain concepts visually
+- Share step-by-step guides
+
+---
 
 ## 🖥️ Supported Platforms
 
@@ -86,36 +121,41 @@ Available for:
 - macOS
 - Windows
 
+More platforms may be supported in the future.
+
+---
 
 ## 📥 Download Lumshot
 
-Get the latest version:
+Get the latest version from the official website:
 
 👉 https://lumshot.app/download
 
+---
 
 ## 🌐 Learn More
 
-Visit the official website:
+Visit the official Lumshot website:
 
 👉 https://lumshot.app
 
+---
 
 ## 🐛 Feedback & Support
 
-Found a bug or have a suggestion?
+Have a feature request or found a bug?
 
-Visit:
+Contact us:
 
 👉 https://lumshot.app/support
 
+---
 
 ## 📄 License
 
 Copyright © Lumshot.
 
-Terms of service:
-https://lumshot.app/terms
+For terms of service and privacy policy:
 
-Privacy policy:
-https://lumshot.app/privacy
+- https://lumshot.app/terms
+- https://lumshot.app/privacy
