@@ -1,3 +1,3 @@
-# LumShot Releases
+# Lumsot Releases
 
 Official LumShot application releases.
