@@ -5,11 +5,11 @@
 </p>
 
 <h3 align="center">
-Capture, annotate, and share screenshots faster.
+Capture, annotate, record, and share screenshots faster.
 </h3>
 
 <p align="center">
-A modern screenshot and visual communication tool for Windows.
+A modern screenshot and screen recording tool for macOS and Windows.
 </p>
 
 <p align="center">
@@ -21,80 +21,91 @@ A modern screenshot and visual communication tool for Windows.
 
 ## ✨ About Lumshot
 
-Lumshot is a modern screenshot tool designed for developers, designers, QA teams, and anyone who needs to explain things visually.
+Lumshot is a modern screenshot and screen recording app built for developers, designers, QA teams, and anyone who needs to communicate visually.
 
-Capture your screen, add annotations, highlight important details, extract text with OCR, redact sensitive information, and share polished visuals in seconds.
+Capture your screen, annotate important details, extract text with OCR, redact sensitive information, record walkthroughs, and share polished visuals in seconds.
 
-Unlike traditional screenshot tools, Lumshot focuses on turning screenshots into clear communication.
+Lumshot turns screenshots into clear, actionable communication.
 
 
 ## 🚀 Features
 
-### 📸 Fast Screenshot Capture
+### 📸 Screenshot Capture
 - Full screen capture
 - Area selection
 - Window capture
-- Quick keyboard shortcuts
+- Scrolling capture
+- Instant screenshot editing
 
-### ✏️ Powerful Annotation Tools
+### ✏️ Powerful Annotation
 - Arrows
 - Shapes
 - Text
 - Highlights
-- Blur sensitive information
-- Step numbers
+- Blur tools
+- Step indicators
 - Callouts
 
-### 🤖 AI Screenshot Workflow
-- Capture and instantly paste into AI tools
-- Designed for ChatGPT, Claude, Gemini, and other assistants
-- Explain problems visually without extra steps
+### 🤖 AI-Powered Workflow
+- Capture and instantly paste screenshots into AI assistants
+- Designed for ChatGPT, Claude, Gemini, and other AI tools
+- Explain issues faster with visual context
 
-### 🔍 OCR & Text Extraction
-Extract text directly from screenshots and make information searchable and reusable.
+### 🔍 OCR Text Extraction
+Extract text from screenshots and reuse information instantly.
 
 ### 🔒 Smart Redaction
-Automatically hide sensitive information before sharing screenshots.
+Protect private information by hiding sensitive content before sharing.
 
 ### 🎥 Screen Recording
-Record your screen and create easy-to-share visual explanations.
+Create quick recordings for tutorials, bug reports, and product feedback.
 
 
-## 💡 Why Lumshot?
+## 💡 Built For
 
-Screenshots are often the fastest way to explain a problem, but most tools stop after capturing an image.
+### Developers
+- Explain bugs clearly
+- Share error messages
+- Create better issue reports
 
-Lumshot helps you:
+### Designers
+- Give visual feedback
+- Review interfaces
+- Share design improvements
 
-- Report bugs clearly
-- Explain UI feedback
-- Create tutorials
-- Share design reviews
-- Communicate technical issues faster
+### Teams
+- Communicate faster
+- Create documentation
+- Replace long explanations with visuals
 
 
 ## 🖥️ Supported Platforms
 
-Currently available for:
-- Windows
+Available for:
+
 - macOS
-
-Coming soon:
-- Linux
+- Windows
 
 
-## 📥 Download
+## 📥 Download Lumshot
 
-Download the latest version from:
+Get the latest version:
 
 👉 https://lumshot.app/download
 
 
-## 🛠️ Development
+## 🌐 Learn More
 
-This repository contains release information and resources for Lumshot.
+Visit the official website:
 
-For feature requests, bug reports, or feedback:
+👉 https://lumshot.app
+
+
+## 🐛 Feedback & Support
+
+Found a bug or have a suggestion?
+
+Visit:
 
 👉 https://lumshot.app/support
 
@@ -103,6 +114,8 @@ For feature requests, bug reports, or feedback:
 
 Copyright © Lumshot.
 
-See the license terms at:
-
+Terms of service:
 https://lumshot.app/terms
+
+Privacy policy:
+https://lumshot.app/privacy
