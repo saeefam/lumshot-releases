@@ -14,7 +14,7 @@ A screenshot and screen recording app for Windows, macOS and Linux.</p>
 </p>
 
 <p>
-<a href="https://github.com/saeefam/lumshot-releases/releases/latest"><img src="https://img.shields.io/github/v/release/saeefam/lumshot-releases?label=latest&color=15803d" alt="Latest release"></a>
+<a href="https://github.com/saeefam/lumshot-releases/releases/latest"><img src="https://img.shields.io/github/v/release/saeefam/lumshot-releases?label=latest&style=flat-square&labelColor=171717&color=1EB46C" alt="Latest release"></a>
 </p>
 
 <p>
