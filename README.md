@@ -26,10 +26,7 @@ A screenshot and screen recording app for Windows, macOS and Linux.</p>
 
 <br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.webp">
-  <img src="assets/hero-light.webp" width="100%" alt="The Lumshot editor showing a dashboard screenshot marked up with an arrow, a highlight and numbered steps on a gradient background">
-</picture>
+<img src="assets/hero-dark.webp" width="100%" alt="The Lumshot editor showing a dashboard screenshot marked up with an arrow, a highlight and numbered steps on a gradient background">
 
 </div>
 
@@ -43,28 +40,19 @@ Finish it with a background, a window frame, padding and a shadow, then copy it,
 
 Record the full screen, an area or a window, with your microphone and a camera bubble. Split and reorder clips, change their speed, zoom in on details, add a voiceover, and export to MP4 or GIF. On Windows, Lumshot can add zooms that follow your clicks.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/record-dark.webp">
-  <img src="assets/record-light.webp" width="100%" alt="A screen recording in the Lumshot editor, split into three clips with two zooms on the timeline">
-</picture>
+<img src="assets/record-dark.webp" width="100%" alt="A screen recording in the Lumshot editor, split into three clips with two zooms on the timeline">
 
 ## Hide private details
 
 Smart Redaction finds details such as email addresses, phone numbers, card numbers and API keys, and covers them in one step. Detection runs on your computer. Review the result before you share it.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/redact-dark.webp">
-  <img src="assets/redact-light.webp" width="100%" alt="Smart Redaction covering the email addresses, phone number, card number and IP address in a sample customer record">
-</picture>
+<img src="assets/redact-dark.webp" width="100%" alt="Smart Redaction covering the email addresses, phone number, card number and IP address in a sample customer record">
 
 ## Copy text from any image
 
 Text extraction turns a screenshot into text you can copy or save as a note, and picks out links and QR codes. It also runs on your computer.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/text-dark.webp">
-  <img src="assets/text-light.webp" width="100%" alt="Text extracted from a screenshot of a release checklist, shown beside the original image">
-</picture>
+<img src="assets/text-dark.webp" width="100%" alt="Text extracted from a screenshot of a release checklist, shown beside the original image">
 
 ## Send it where the work happens
 
